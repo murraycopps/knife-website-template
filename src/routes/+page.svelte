@@ -2,7 +2,7 @@
 	import DisplayBox from './DisplayBox.svelte';
 	import Data from '$lib/scripts/Data.js';
 	import { onMount } from 'svelte';
-	import CircleDance from '$lib/images/CircleDance.png';
+	import Logo from '$lib/images/Logo.png';
 	let galleryKnife;
 	let availableKnife;
 	let projects = [];
@@ -23,19 +23,16 @@
 <div class="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-4 text-center">
 	<div class="grid grid-cols-1 sm:grid-cols-5 sm:col-span-2  lg:col-span-3 gap-4 p-10">
 		<img
-			src={CircleDance}
+			src={Logo}
 			loading="lazy"
 			alt="circle dance logo"
 			class="mx-auto w-full sm:col-span-2"
 		/>
 		<div class="flex flex-col gap-4 p-4 justify-evenly sm:col-span-3">
-			<h1 class="text-5xl font-bold text-center text-oglala-500 ">Circle Dance Tools</h1>
+			<h1 class="text-5xl font-bold text-center text-base-500 ">Name</h1>
 
 			<p class="text-2xl enter text-l text-white sm:col-span-3">
-				Inspired by years of carving and bushcraft in the woods, Circle Dance knives are built for
-				real work—simple, reliable, and ready to be used hard. Each blade is handcrafted from
-				premium steels paired with durable wood or micarta handles, and designed to deliver top-tier
-				performance whether you're deep in the forest or carving at home.
+				Paragraph about the website and maker
 			</p>
 		</div>
 	</div>
@@ -47,7 +44,7 @@
 			name={galleryKnife.name}
 			description={galleryKnife.description}
 			link="/gallery"
-			label="Gallery of past knives"
+			label="example link to gallery"
 			oneImage
 		/>
 		<DisplayBox
@@ -55,7 +52,7 @@
 			name={availableKnife.name}
 			description={availableKnife.description}
 			link="/gallery/available"
-			label="Currently available knives"
+			label="example link to available knives"
 			oneImage
 		/>
 		<DisplayBox
@@ -63,7 +60,7 @@
 			name={projects[0].name}
 			description={projects[0].description}
 			link="/projects"
-			label="Other projects I have completed"
+			label="example link to projects"
 			oneImage
 		/>
 	{/if}

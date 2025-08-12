@@ -18,8 +18,8 @@
 	};
 </script>
 
-<a class="flex flex-col justify-start mx-auto knife-box bg-oglala-800 hover:bg-oglala-700 text-white" on:mouseenter={() => (hovered = true)} on:mouseleave={() => (hovered = false)} href={link}>
-	<div class="relative flex gap-4 text-2xl text-oglala-900 text-bold">
+<a class="flex flex-col justify-start mx-auto knife-box bg-base-800 hover:bg-base-700 text-white" on:mouseenter={() => (hovered = true)} on:mouseleave={() => (hovered = false)} href={link}>
+	<div class="relative flex gap-4 text-2xl text-base-900 text-bold">
 		{#each images as img, i}
 			<img
 				src={img + '.jpeg'}
@@ -37,7 +37,7 @@
 				>{'>'}</button
 			>
 		{/if}
-		<h3 class="absolute bottom-0 w-full text-2xl font-bold {hovered ? "bg-oglala-700 opacity-1" : "bg-oglala-800 opacity-0"} text-white">{name}</h3>
+		<h3 class="absolute bottom-0 w-full text-2xl font-bold {hovered ? "bg-base-700 opacity-1" : "bg-base-800 opacity-0"} text-white">{name}</h3>
 	</div>
 	<h2 class="p-4 text-xl font-bold text-center">{label}</h2>
 </a>

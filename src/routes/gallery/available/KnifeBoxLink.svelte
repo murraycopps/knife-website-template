@@ -42,7 +42,7 @@
 		<a
 			href={link}
 			target="_blank"
-			class="self-center py-2 text-2xl rounded-full text-base hover:text-base-400"
+			class="self-center py-2 text-2xl rounded-full text-base- hover:text-base-400"
 			>Purchase at: {link}</a
 		>
 	{/if}

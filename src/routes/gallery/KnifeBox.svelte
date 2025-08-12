@@ -15,8 +15,8 @@
 	};
 </script>
 
-<div class="flex flex-col justify-start gap-4 mx-auto knife-box text-oglala">
-	<div class="relative flex gap-4 text-2xl text-oglala-900 text-bold">
+<div class="flex flex-col justify-start gap-4 mx-auto knife-box text-base">
+	<div class="relative flex gap-4 text-2xl text-base-900 text-bold">
 		{#each images as img, i}
 			<img
 				src={img + '.jpeg'}
